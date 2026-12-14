@@ -13,13 +13,13 @@ Chọn **một** trong hai cách. Đừng cài cả hai trong cùng project (tr�
 **Window > Package Manager > + > Add package from git URL...** rồi dán:
 
 ```
-https://github.com/Blackgemsglobal/ForceUpdate.git
+https://github.com/umitatsuu/ForceUpdate.git
 ```
 
 Hoặc thêm vào `Packages/manifest.json`:
 
 ```json
-"com.blackgems.forceupdate": "https://github.com/Blackgemsglobal/ForceUpdate.git#v1.0.0"
+"com.blackgems.forceupdate": "https://github.com/umitatsuu/ForceUpdate.git#v1.0.0"
 ```
 
 - Thêm `#v1.0.0` (tag) để ghim phiên bản; bỏ đi thì lấy bản mới nhất của nhánh `main`. Cập nhật: đổi tag, hoặc bấm **Update** trong Package Manager.

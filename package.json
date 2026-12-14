@@ -12,11 +12,11 @@
   ],
   "author": {
     "name": "Blackgems",
-    "url": "https://github.com/Blackgemsglobal"
+    "url": "https://github.com/umitatsuu"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Blackgemsglobal/ForceUpdate.git"
+    "url": "https://github.com/umitatsuu/ForceUpdate.git"
   },
   "dependencies": {
     "com.unity.ugui": "1.0.0",
