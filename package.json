@@ -1,0 +1,29 @@
+{
+  "name": "com.blackgems.forceupdate",
+  "version": "1.0.0",
+  "displayName": "Force Update",
+  "description": "Blocks outdated installs: when the installed version code is lower than the minimum in remote config (Firebase Remote Config key force_update), a blocking popup sends the player to the store. No game code changes. Menu: Tools > Force Update.",
+  "unity": "2021.3",
+  "keywords": [
+    "force update",
+    "remote config",
+    "firebase",
+    "in-app update"
+  ],
+  "author": {
+    "name": "Blackgems",
+    "url": "https://github.com/Blackgemsglobal"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Blackgemsglobal/ForceUpdate.git"
+  },
+  "dependencies": {
+    "com.unity.ugui": "1.0.0",
+    "com.unity.textmeshpro": "3.0.6",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.ui": "1.0.0"
+  }
+}

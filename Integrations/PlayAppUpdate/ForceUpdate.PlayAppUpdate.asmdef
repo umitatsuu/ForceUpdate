@@ -1,0 +1,23 @@
+{
+    "name": "ForceUpdate.PlayAppUpdate",
+    "rootNamespace": "ForceUpdateKit.Integrations",
+    "references": [
+        "ForceUpdate.Runtime",
+        "Google.Play.AppUpdate",
+        "Google.Play.Common"
+    ],
+    "includePlatforms": [
+        "Android",
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "FORCE_UPDATE_PLAY_APPUPDATE"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
